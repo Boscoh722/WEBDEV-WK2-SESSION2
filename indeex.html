@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 2</title>
+</head>
+<body>
+    <h1> Enhanced HTML Elements</h1>
+    <h2> Definition list</h2>
+    <dl>
+        <dt>USA</dt>
+        <dd>United States of America</dd>
+        <dt>UAE</dt>
+        <dd>United Arab Emirates</dd>
+        <dt>PRC</dt>
+        <dd>People's Republic of China</dd>
+    </dl>
+    <h2> Nested list</h2>
+    <ol>
+        <li>Cars
+            <ol type="i">
+                <li>Honda</li>
+                <li>Toyota</li>
+                <li> Camry
+                    <ol type="a">
+                        <li>Hybrid</li>
+                        <li>Petrol</li>
+                        <li>Diesel</li>
+                    </ol>
+                </li>
+                <li>Ford</li>
+            </ol>
+        </li>
+        <li>Bikes
+            <ol>
+                <li>Mountain Bikes</li>
+                <li>Road Bikes</li>
+                <li>Hybrid Bikes</li>
+            </ol>
+        </li>
+                </ol>
+            </ol>
+        </li>
+    </ol>
+    <h2>Multimedia</h2>
+    <h3>Images</h3>
+    <img src="pexels-collines-omondi-3541983-26744694.jpg" alt="Giraffe in Nairobi" width="450" height="500">
+    <h3>Audio</h3>
+    <audio controls>
+        <source src="You'll_never_fail(128k).mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <h3>Video</h3>
+    <video width="450" height="500" controls>
+        <source src="WhatsApp Video 2023-04-25 at 8.52.59 PM.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <h2>Tables</h2>
+    <table>
+    <table border="2" cellpadding="5" cellspacing="0">
+        <thead>
+            <tr>
+                <th>Make</th>
+                <th>Model</th>
+                <th>Year</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Toyota</td>
+                <td>Camry</td>
+                <td>2020</td>
+            </tr>
+            <tr>
+                <td>Honda</td>
+                <td>Civic</td>
+                <td>2019</td>
+            </tr>
+            <tr>
+                <td>Ford</td>
+                <td>F-150</td>
+                <td>2021</td>
+            </tr>
+        </tbody>
+    </table>
+    <h2>Forms</h2>
+    <form action="boscobrilli8@gmail.com" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" cols="50"></textarea>
+        <br><br>
+        <input type="submit" value="Submit">
+    </form> 
+</body>
+</html>
